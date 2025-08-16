@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillCraft Technology</title>
+  <style>
+    /* Reset */
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    html {scroll-behavior: smooth;}
+    body {font-family: Arial, sans-serif; line-height: 1.6; background: #f8fafc; color: #1e293b;}
+
+    /* Navbar */
+    header {
+      position: fixed; top: 0; left: 0; width: 100%;
+      background: #0f172a; color: #fff; padding: 15px 50px;
+      display: flex; justify-content: space-between; align-items: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.4); z-index: 1000;
+    }
+    header h1 {font-size: 22px; color: #38bdf8;}
+    nav ul {display: flex; list-style: none;}
+    nav ul li {margin: 0 15px;}
+    nav ul li a {color: #fff; text-decoration: none; font-weight: bold;}
+    nav ul li a:hover {color: #38bdf8;}
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(to right, #1e3a8a, #2563eb, #38bdf8);
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+      text-align: center; color: #fff; padding: 20px;
+    }
+    .hero h2 {font-size: 50px; margin-bottom: 15px; animation: fadeInDown 1s;}
+    .hero p {font-size: 20px; margin-bottom: 20px; animation: fadeInUp 1.5s;}
+    .hero button {
+      padding: 12px 30px; background: #fff; color: #2563eb; border: none; border-radius: 30px;
+      cursor: pointer; font-size: 18px; font-weight: bold; transition: 0.3s;
+    }
+    .hero button:hover {background: #38bdf8; color: #fff; transform: scale(1.05);}
+    @keyframes fadeInDown {from {opacity: 0; transform: translateY(-30px);} to {opacity: 1; transform: translateY(0);}}
+    @keyframes fadeInUp {from {opacity: 0; transform: translateY(30px);} to {opacity: 1; transform: translateY(0);}}
+
+    /* About */
+    .about {padding: 80px 20px; background: #e0f2fe; text-align: center;}
+    .about h2 {font-size: 36px; margin-bottom: 20px; color: #0f172a;}
+    .about p {max-width: 800px; margin: auto; font-size: 18px; color: #334155;}
+
+    /* Features */
+    .features {padding: 80px 20px; text-align: center;}
+    .features h2 {font-size: 36px; margin-bottom: 40px;}
+    .grid {display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 20px;}
+    .card {
+      background: #fff; padding: 25px; border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: 0.3s; text-align: center;
+    }
+    .card:hover {transform: translateY(-10px); box-shadow: 0 8px 20px rgba(0,0,0,0.2);}
+    .card h3 {margin: 15px 0; color: #1e3a8a;}
+    .icon {font-size: 40px; color: #2563eb;}
+
+    /* Contact */
+    .contact {padding: 80px 20px; background: #f1f5f9; text-align: center;}
+    .contact h2 {font-size: 36px; margin-bottom: 20px;}
+    form {max-width: 500px; margin: auto;}
+    form input, form textarea {
+      width: 100%; padding: 12px; margin: 10px 0;
+      border: 1px solid #cbd5e1; border-radius: 8px;
+    }
+    form button {
+      padding: 12px; background: #2563eb; color: #fff;
+      border: none; border-radius: 8px; cursor: pointer; font-size: 16px;
+    }
+    form button:hover {background: #1e40af;}
+
+    /* Footer */
+    footer {background: #0f172a; color: #fff; text-align: center; padding: 20px;}
+  </style>
+  <!-- Load icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h1>SkillCraft</h1>
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="signup.html">Signup</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <h2>Welcome to SkillCraft Technology</h2>
+    <p>Learn. Explore. Build your future with us.</p>
+    <button onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">Explore</button>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+      At SkillCraft Technology, we aim to empower learners and professionals by providing 
+      cutting-edge tools, seamless platforms, and engaging experiences. 
+      From interactive learning to smooth user experiences, we combine innovation with simplicity.
+    </p>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="features">
+    <h2>Our Features</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="icon"><i data-feather="user"></i></div>
+        <h3>Seamless User Signup/Login</h3>
+        <p>Simple and secure signup process with instant alerts for successful registration and smooth redirection back to the main page.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><i data-feather="monitor"></i></div>
+        <h3>Interactive Landing Page</h3>
+        <p>Fully responsive design across devices with modern UI, smooth scrolling, and clear call-to-action buttons.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><i data-feather="layers"></i></div>
+        <h3>Explore Section</h3>
+        <p>Smooth scroll navigation, dynamic highlights, and engaging content blocks with hover effects.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><i data-feather="mail"></i></div>
+        <h3>Contact & Support</h3>
+        <p>Quick communication via contact form including Name, Email, and Message fields for instant support.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 SkillCraft Technology. All rights reserved.</p>
+  </footer>
+
+  <script>
+    feather.replace();
+  </script>
+</body>
+</html>
